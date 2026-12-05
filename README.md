@@ -68,12 +68,3 @@ docs/            design + implementation plan
 ## Design goals
 
 Pure explorer (no survival yet), first-person, tropical only, Godot 4, Imagine offline art.
-
-
----
-## Hinweis zum GitHub-Backup (2026-12-05)
-
-Privates Backup der Quelltexte von Florian Marx. Quelle: PC: C:\Users\flori\AndroidStudioProjects\IslandWalk.
-
-Nicht enthalten (Secrets/Binärdateien): große Modelle/Texturen und Binärdateien weggelassen.
-Die Werte wurden entfernt oder durch `REDACTED` ersetzt; bitte vor dem Einsatz aus der lokalen Konfiguration ergänzen (siehe `.env.example`/`config.example`, falls vorhanden).

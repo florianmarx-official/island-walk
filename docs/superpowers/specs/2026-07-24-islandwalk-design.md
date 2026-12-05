@@ -3,7 +3,7 @@
 **Date:** 2026-07-24  
 **Status:** Approved for planning  
 **Platform:** Android (Godot 4 export)  
-**Project root:** `C:\Users\flori\AndroidStudioProjects\IslandWalk`
+**Project root:** `<project-root>`
 
 ## 1. Product summary
 

@@ -147,7 +147,7 @@ Project → Export → Android. Landscape only. See design spec:
 - [ ] **Step 5: Create placeholder main scene path dirs**
 
 ```powershell
-$root = "C:\Users\flori\AndroidStudioProjects\IslandWalk"
+$root = "<project-root>"
 @(
   "godot/scenes/player",
   "godot/scenes/ui",
@@ -164,7 +164,7 @@ $root = "C:\Users\flori\AndroidStudioProjects\IslandWalk"
 - [ ] **Step 6: Commit**
 
 ```powershell
-cd C:\Users\flori\AndroidStudioProjects\IslandWalk
+cd <project-root>
 git add godot/project.godot godot/icon.svg README.md
 git commit -m "chore: scaffold Godot 4 IslandWalk project"
 ```
@@ -248,7 +248,7 @@ func _init() -> void:
 - [ ] **Step 3: Run tests — expect fail (missing compass or class)**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: error loading `compass.gd` or failures / non-zero (or skip if suite fails to load — ensure runner prints failure). If Godot prints "Can't open" for compass, that is the expected fail before implementation.
@@ -293,7 +293,7 @@ func format_heading(yaw_rad: float) -> String:
 - [ ] **Step 5: Re-run tests**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: `ALL TESTS PASSED` (other suites skipped until created) or only compass suite run with pass. Adjust runner if empty suites cause issues — only load existing files (already does).
@@ -362,7 +362,7 @@ func run() -> Array:
 - [ ] **Step 3: Run tests — expect fail**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: failures / load errors for missing scripts.
@@ -418,7 +418,7 @@ func format_time() -> String:
 - [ ] **Step 6: Run tests — expect pass**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: `ALL TESTS PASSED`
@@ -483,7 +483,7 @@ func run() -> Array:
 - [ ] **Step 2: Run — expect fail**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 - [ ] **Step 3: Implement progress store**
@@ -533,7 +533,7 @@ func all_discovered_ids() -> PackedStringArray:
 - [ ] **Step 4: Run — expect pass**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: `ALL TESTS PASSED`
@@ -977,7 +977,7 @@ Ensure `project.godot` `run/main_scene` points to `res://scenes/main.tscn`.
 - [ ] **Step 4: Run unit tests again**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: `ALL TESTS PASSED`
@@ -1113,7 +1113,7 @@ git commit -m "art: Imagine key art, material refs, promo clip; apply sand/sky l
 - [ ] **Step 3: Export debug APK**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --export-debug "Android" "C:\Users\flori\AndroidStudioProjects\IslandWalk\export\IslandWalk-debug.apk"
+& $GODOT --path "<project-root>\godot" --export-debug "Android" "<project-root>\export\IslandWalk-debug.apk"
 ```
 
 Expected: APK created (may need keystore/sdk one-time setup). If export fails, document exact error in README troubleshooting; project must still run on desktop.
@@ -1140,7 +1140,7 @@ Do not commit large keystores or local SDK paths with secrets.
 - [ ] **Step 1: Run unit tests**
 
 ```powershell
-& $GODOT --path "C:\Users\flori\AndroidStudioProjects\IslandWalk\godot" --headless -s res://tests/run_tests.gd
+& $GODOT --path "<project-root>\godot" --headless -s res://tests/run_tests.gd
 ```
 
 Expected: `ALL TESTS PASSED`

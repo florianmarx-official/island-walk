@@ -10,7 +10,7 @@ Die Insel-Geometrie kommt aus **Blender**, nicht mehr aus Godot-Würfeln/Heightm
 ## Insel neu erzeugen
 
 ```powershell
-cd C:\Users\flori\AndroidStudioProjects\IslandWalk
+cd <project-root>
 & "C:\Program Files\Blender Foundation\Blender 3.0\blender.exe" --background --python blender\create_island.py
 ```
 

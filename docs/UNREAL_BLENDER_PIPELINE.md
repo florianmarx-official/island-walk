@@ -23,7 +23,7 @@ Godot-Prozedural-Meshes können das optisch nicht zuverlässig liefern.
 ## Projekt
 
 ```
-C:\Users\flori\AndroidStudioProjects\IslandWalkUE\
+<IslandWalkUE-root>\
   IslandWalkUE.uproject
   Config\
   Content\          # Maps, Meshes, Materials, Textures
