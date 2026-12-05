@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3 uid="uid://main_islandwalk"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://island_islandwalk" path="res://scenes/world/island.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://player_islandwalk" path="res://scenes/player/player.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://gameui_islandwalk" path="res://scenes/ui/game_ui.tscn" id="4"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Island" parent="." instance=ExtResource("2")]
+
+[node name="Player" parent="." instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 20)
+
+[node name="GameUI" parent="." instance=ExtResource("4")]

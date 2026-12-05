@@ -1,0 +1,14 @@
+.superpowers/
+.godot/
+export/
+android/
+*.translation
+# Keep committed art; ignore local editor caches only
+
+.env
+*.keystore
+*.jks
+key.properties
+keystore.properties
+local.properties
+*credentials*.json
